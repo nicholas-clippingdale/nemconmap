@@ -1,0 +1,30 @@
+[project]
+name = "nemconmap"
+version = "0.0.1"
+authors = [
+  { name="Nicholas Clippingdale", email="nick.clippingdale@gmail.com" },
+]
+dependencies = [
+     "os>=3.14.3"
+    ,"pandas>=2.2.3"
+	,"geopandas>=1.1.2"
+    ,"folium>=0.20.0"
+    ,"nemosis>=3.8.1"
+]
+description = "A package to visualise constraints in the National Electricity Market (NEM) of Australia."
+readme = "README.md"
+requires-python = ">=3.14"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+license = "GPL-3.0-or-later"
+license-files = ["LICEN[CS]E*"]
+
+[build-system]
+requires = ["hatchling >= 1.26"]
+build-backend = "hatchling.build"
+
+[project.urls]
+Homepage = "https://github.com/nicholas-clippingdale/nemconmap"
+Issues = "https://github.com/nicholas-clippingdale/nemconmap/issues"
